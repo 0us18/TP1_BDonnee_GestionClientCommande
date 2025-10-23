@@ -5,9 +5,14 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace TP_Basededonnee_Gestionclientcommandes.Models
+
 {
-    internal class Commande
+    public class Commande
     {
-        h:bj
+        public int IdCommande { get; set; }
+        public DateTime DateCommande { get; set; }
+        public decimal Montant { get; set; }
+        public string? Description { get; set; }
+        public int IdClient { get; set; }
     }
 }
