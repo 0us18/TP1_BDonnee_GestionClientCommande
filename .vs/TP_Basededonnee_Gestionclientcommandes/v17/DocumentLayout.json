@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{498B490B-C5FE-463E-9C40-B3EB0CDC226D}|TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes.csproj|c:\\users\\dell\\source\\repos\\tp_basededonnee_gestionclientcommandes\\tp_basededonnee_gestionclientcommandes\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498B490B-C5FE-463E-9C40-B3EB0CDC226D}|TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes.csproj|solutionrelative:tp_basededonnee_gestionclientcommandes\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498B490B-C5FE-463E-9C40-B3EB0CDC226D}|TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes.csproj|c:\\users\\dell\\source\\repos\\tp_basededonnee_gestionclientcommandes\\tp_basededonnee_gestionclientcommandes\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498B490B-C5FE-463E-9C40-B3EB0CDC226D}|TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes.csproj|solutionrelative:tp_basededonnee_gestionclientcommandes\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498B490B-C5FE-463E-9C40-B3EB0CDC226D}|TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes.csproj|c:\\users\\dell\\source\\repos\\tp_basededonnee_gestionclientcommandes\\tp_basededonnee_gestionclientcommandes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498B490B-C5FE-463E-9C40-B3EB0CDC226D}|TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes.csproj|solutionrelative:tp_basededonnee_gestionclientcommandes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Commande.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes\\Models\\Commande.cs",
+              "RelativeDocumentMoniker": "TP_Basededonnee_Gestionclientcommandes\\Models\\Commande.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes\\Models\\Commande.cs*",
+              "RelativeToolTip": "TP_Basededonnee_Gestionclientcommandes\\Models\\Commande.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:54:12.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "TP_Basededonnee_Gestionclientcommandes\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes\\Models\\Client.cs*",
+              "RelativeToolTip": "TP_Basededonnee_Gestionclientcommandes\\Models\\Client.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:53:16.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes\\Program.cs",
+              "RelativeDocumentMoniker": "TP_Basededonnee_Gestionclientcommandes\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\TP_Basededonnee_Gestionclientcommandes\\TP_Basededonnee_Gestionclientcommandes\\Program.cs",
+              "RelativeToolTip": "TP_Basededonnee_Gestionclientcommandes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:51:36.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
